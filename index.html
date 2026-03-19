@@ -10,7 +10,7 @@
 
   <script>
     (function(){
-      emailjs.init("YOUR_PUBLIC_KEY"); // <-- replace this
+      emailjs.init(8THihzZvpunhC8iDr); // <-- replace this
     })();
   </script>
 </head>
@@ -34,7 +34,7 @@
 
       const message = document.getElementById("messageInput").value;
 
-      emailjs.send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", {
+      emailjs.send("service_1qvbytj", "template_zaq5msq", {
         message: message
       })
       .then(() => {
